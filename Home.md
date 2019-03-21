@@ -3,8 +3,8 @@
 | Declarative  |დეკლარატიული|
 | Component  | კომპონენტი  |
 | Stateful Component  | state-იანი კომპონენტი  |
-| controlled components  | კონტროლირებადი კომპონენტი  |
-| uncontrolled components  | არაკონტროლირებადი კომპონენტი  |
+| controlled components  | კონტროლირებული კომპონენტი  |
+| uncontrolled components  | არაკონტროლირებული კომპონენტი  |
 | render  | დარენდერება  |
 | data  | მონაცემები  |
 | Application  | აპლიკაცია  |
@@ -14,8 +14,8 @@
 | Attributes |  ატრიბუტები |
 | Elements  |  ელემენტები |
 | Functional Components  | ფუნცქიური კომპონენტები  |
-| Class Components  | კლასიანი კომპონენეტები  |
-| Function component  |  ფუნქცია კომპონენტი |
+| Class Components  | კლას-კომპონენეტები  |
+| Function component  |  ფუნქციური კომპონენტი |
 | Composition  | კომპოზიცია  |
 | Inheritance  |  მემკვიდრეობა |
 | Lifecycle  |  არსებობის ციკლი |
@@ -27,7 +27,7 @@
 | callback | ქოლბექი | 
 | shallow rendering | ზედაპირული დარენდერება |
 | deprecated | მოძველებული |
-| Cross-Cutting Concerns | გამოჭოლი საკითხები |
+| Cross-Cutting Concerns | გამჭოლი საკითხები |
 | HOC | HOC |
 | higher-order-component | მაღალი-რიგის-კომპონენტი |
 | Reconciliation | შეთანხმება |
