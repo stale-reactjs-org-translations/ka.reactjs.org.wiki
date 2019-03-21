@@ -1,51 +1,49 @@
 | ინგლისური  | ქართული |
 | ------------- | ------------- |
-| Declarative  |   |
+| Declarative  |დეკლარატიული|
 | Component  | კომპონენტი  |
-| Stateful Component  |   |
-| controlled components  |   |
-| uncontrolled components  |   |
-| render  |   |
-| data  |   |
+| Stateful Component  | state-იანი კომპონენტი  |
+| controlled components  | კონტროლირებადი კომპონენტი  |
+| uncontrolled components  | არაკონტროლირებადი კომპონენტი  |
+| render  | დარენდერება  |
+| data  | მონაცემები  |
 | Application  | აპლიკაცია  |
-| External Plugins  |   |
-| Third Plugins  |   |
+| External Plugins  |  გარე პლაგინები |
 | Syntax  | სინტაქსი  |
-| Embedding Expressions  |   |
-| Attributes |   |
-| Elements  |   |
-| Functional Components  |   |
-| Class Components  |   |
-| Function component  |   |
-| Composition  |   |
-| Inheritance  |   |
-| Lifecycle  |   |
-| Handling Events  |   |
-| Conditional Rendering |  |
-| Operator |  |
-| reuse |  |
-| mock |  |
-| callback |  | 
-| shallow rendering |  |
-| deprecated |  |
-| Legacy |  |
+| Embedding Expressions  |  |
+| Attributes |  ატრიბუტები |
+| Elements  |  ელემენტები |
+| Functional Components  | ფუნცქიური კომპონენტები  |
+| Class Components  | კლასიანი კომპონენეტები  |
+| Function component  |  ფუნქცია კომპონენტი |
+| Composition  | კომპოზიცია  |
+| Inheritance  |  მემკვიდრეობა |
+| Lifecycle  |  არსებობის ციკლი |
+| Handling Events  | event-ების მართვა  |
+| Conditional Rendering | პირობითი დარენდერება |
+| Operator | ოპერატორი |
+| reuse | თავიდან გამოყენება |
+| mock | ყალბი |
+| callback | ქოლბექი | 
+| shallow rendering | ზედაპირული დარენდერება |
+| deprecated | მოძველებული |
 | Cross-Cutting Concerns |  |
-| HOC |  |
+| HOC | HOC |
 | higher-order-component |  |
-| Reconciliation |  |
-| local state |  |
+| Reconciliation | შეთანხმება |
+| local state | ლოკალური მდგომარეობა |
 | asserts |  |
 | reusable |  |
-| reuse |  |
+| reuse | თავიდან გამოყენება |
 | Vendor Prefix |  |
-| Tutorial |  |
-| Tip |  |
-| Note |  |
-| example |  |
-| Reference |  |
-| Importing |  |
+| Tutorial | შესავალი |
+| Tip | რჩევა |
+| Note | შენიშვნა |
+| example | მაგალითი |
+| Reference | მითითება |
+| Importing | შემოტანა |
 | opt-in |  |
-| section |  |
-| Overview |  |
-| Try it on CodePen |  |
+| section | სექცია |
+| Overview | მიმოხილვა |
+| Try it on CodePen | ნახეთ CodePen-ზე |
 
