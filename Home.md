@@ -10,7 +10,7 @@
 | Application  | აპლიკაცია  |
 | External Plugins  |  გარე პლაგინები |
 | Syntax  | სინტაქსი  |
-| Embedding Expressions  |  |
+| Embedding Expressions  | ტერმინის ჩადგმა |
 | Attributes |  ატრიბუტები |
 | Elements  |  ელემენტები |
 | Functional Components  | ფუნცქიური კომპონენტები  |
@@ -27,13 +27,13 @@
 | callback | ქოლბექი | 
 | shallow rendering | ზედაპირული დარენდერება |
 | deprecated | მოძველებული |
-| Cross-Cutting Concerns |  |
+| Cross-Cutting Concerns | გამოჭოლი საკითხები |
 | HOC | HOC |
-| higher-order-component |  |
+| higher-order-component | მაღალი-რიგის-კომპონენტი |
 | Reconciliation | შეთანხმება |
 | local state | ლოკალური მდგომარეობა |
-| asserts |  |
-| reusable |  |
+| asserts | თვლის |
+| reusable | გამოყენებადი |
 | reuse | თავიდან გამოყენება |
 | Vendor Prefix |  |
 | Tutorial | შესავალი |
