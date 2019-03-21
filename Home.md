@@ -36,7 +36,7 @@
 | reusable | გამოყენებადი |
 | reuse | თავიდან გამოყენება |
 | Vendor Prefix |  |
-| Tutorial | შესავალი |
+| Tutorial | გაკვეთილი |
 | Tip | რჩევა |
 | Note | შენიშვნა |
 | example | მაგალითი |
